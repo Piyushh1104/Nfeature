@@ -36,9 +36,10 @@ Nfeature: A platform for computing features of nucleotide sequences
 
 16 December 2021
 
-## Correct DOI
+## DOI
 
 https://doi.org/10.1101/2021.12.14.472723
+https://doi.org/10.5281/zenodo.20289979
 
 ---
 
